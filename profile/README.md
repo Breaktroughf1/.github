@@ -51,6 +51,7 @@
 
 | Repository | About |
 |---|---|
+| [meetwise](https://github.com/Breaktroughf1/meetwise) | Offline, evidence-backed meeting notes: local speech recognition, speaker detection and a local LLM turn recordings into decisions and action items, each linked to the transcript line it came from. Runs fully offline on one consumer GPU. AGPL-3.0 · [DOI 10.5281/zenodo.24766534](https://doi.org/10.5281/zenodo.24766534) |
 | [lockward](https://github.com/Breaktroughf1/lockward) | A lockfile and policy gate for the skills, MCP servers, hooks and rules files AI coding agents load. Fails CI when anything changes without approval. Offline, Apache-2.0 |
 | [flutter_mfa](https://github.com/Breaktroughf1/flutter_mfa) | Multi-factor authentication toolkit for Flutter and Dart applications |
 | [flutter_ar_vr](https://github.com/Breaktroughf1/flutter_ar_vr) | AR and VR integration for Flutter developers |
@@ -58,6 +59,8 @@
 | [Entrypoint-Attendance-Control](https://github.com/Breaktroughf1/Entrypoint-Attendance-Control) | RFID door lock with automated attendance tracking |
 | [emotion-tracker](https://github.com/Breaktroughf1/emotion-tracker) | Web app that analyses and records emotions through facial recognition |
 | [Emotion-Detection](https://github.com/Breaktroughf1/Emotion-Detection) | Real-time CNN emotion detection trained on FER-2013 |
+
+**MeetWise** is also the subject of a research paper by its developers, now in drafting (not yet submitted). Its evaluation data and scripts are public in the repository.
 
 **Flutter MFA packages** (published on pub.dev under the verified breaktroughf1.com publisher):
 
@@ -90,4 +93,4 @@ Questions, ideas and things you've built with our packages belong in **[GitHub D
 
 ---
 
-<p align="center">Our open-source projects are released under the MIT License unless stated otherwise.<br/>© 2025–2026 BreaktroughF1 LLP</p>
+<p align="center">Our open-source projects are released under the MIT License unless stated otherwise (MeetWise: AGPL-3.0; Lockward: Apache-2.0).<br/>© 2025–2026 BreaktroughF1 LLP</p>
